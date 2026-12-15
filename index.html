@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO الأساسي -->
+  <title>صُنّاع القادة | تطبيق التفوق لطلاب الثالث الثانوي العلمي</title>
+  <meta name="description" content="شرح كامل لمنهج الثالث الثانوي العلمي بالصوت والصورة، أكثر من 80 نموذجًا وزاريًا محلولًا، ملخصات واختبارات، ويعمل بدون إنترنت — حمّل التطبيق وانضم إلى مجتمع واتساب.">
+  <meta name="keywords" content="صناع القادة, تطبيق صناع القادة, ثالث ثانوي علمي, اليمن, المنهج الوطني, اختبارات وزارية, مركز صناع القادة, تدريب وتعليم">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0C0C0E" id="themeColor">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- تطبيق الوضع (داكن/فاتح) قبل الرسم لتجنّب الوميض -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('sqel-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <meta name="author" content="مركز صُنّاع القادة للاستشارات والتدريب">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_YE">
+  <meta property="og:title" content="صُنّاع القادة | تطبيق التفوق لطلاب الثالث الثانوي العلمي">
+  <meta property="og:description" content="منصة تعليمية متكاملة من مركز صُنّاع القادة للاستشارات والتدريب: شرح احترافي كامل للمنهج، اختبارات وزارية محلولة، ونخبة من أفضل المدرسين — في جوّالك.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="صُنّاع القادة | تطبيق التفوق لطلاب الثالث الثانوي العلمي">
+  <meta name="twitter:description" content="شرح كامل للمنهج بالصوت والصورة، أكثر من 80 نموذجًا وزاريًا محلولًا، ويعمل بدون إنترنت. حمّل التطبيق وانضم إلى مجتمعنا.">
+  <meta name="twitter:image" content="assets/og-image.jpg">
+
+  <!-- الأيقونات -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- الخطوط (محلية لضمان سرعة التحميل) -->
+  <link rel="preload" href="assets/fonts/tajawal-800-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- البيانات المنظّمة -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "صناع القادة",
+    "operatingSystem": "Android",
+    "applicationCategory": "EducationalApplication",
+    "inLanguage": "ar",
+    "description": "تطبيق تعليمي متخصص في شرح منهج الصف الثالث الثانوي العلمي في الجمهورية اليمنية، مع اختبارات وزارية وتصحيح آلي.",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.sqel",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "ratingCount": "538" },
+    "author": {
+      "@type": "Organization",
+      "name": "مركز صناع القادة للاستشارات والتدريب",
+      "address": { "@type": "PostalAddress", "addressLocality": "صنعاء", "addressCountry": "YE" },
+      "telephone": "+967770999795",
+      "email": "sonaacustmer@gmail.com",
+      "url": "https://sonnaaalqadah.com",
+      "hasMap": "https://maps.app.goo.gl/wEcUW5qWr5DiNKgw7"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#about">تخطَّ إلى المحتوى</a>
+
+  <!-- ══════════════ الهيدر ══════════════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="صُنّاع القادة — البداية">
+        <img src="assets/logo.png" alt="شعار تطبيق صُنّاع القادة" width="38" height="45" class="brand-logo">
+        <span class="brand-name">تطبيق صُنّاع القادة</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#hero">البداية</a>
+        <a href="#about">عن التطبيق</a>
+        <a href="#features">المميزات</a>
+        <a href="#why">لماذا نحن؟</a>
+        <a href="#community">المجتمع</a>
+        <a href="https://play.google.com/store/apps/details?id=com.sqel" target="_blank" rel="noopener" class="btn btn-red btn-sm nav-cta">
+          حمّل الآن
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="التبديل إلى الوضع الفاتح" title="الوضع الداكن / الفاتح">
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><line x1="12" y1="1.5" x2="12" y2="3.5"/><line x1="12" y1="20.5" x2="12" y2="22.5"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1.5" y1="12" x2="3.5" y2="12"/><line x1="20.5" y1="12" x2="22.5" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="فتح القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══════════════ 1) القسم الرئيسي ══════════════ -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="kicker reveal">
+            <span class="dot" aria-hidden="true"></span>
+            من مركز صُنّاع القادة للاستشارات والتدريب — صنعاء
+          </span>
+
+          <h1 class="reveal d1">
+            تطبيق <span class="grad">صُنّاع القادة</span><br>
+            حيث يبدأ التفوق… وتولد القيادة
+          </h1>
+
+          <p class="hero-sub reveal d2">
+            منصة تعليمية متكاملة تجمع لك شرحًا احترافيًا كاملًا لمنهج الثالث الثانوي العلمي
+            بالصوت والصورة، واختبارات وزارية محلولة، ونخبة من أفضل المدرسين على مستوى
+            الجمهورية — كل ذلك في جوّالك، وفي أي وقت.
+          </p>
+
+          <div class="hero-actions reveal d3">
+            <a class="btn btn-red" href="https://play.google.com/store/apps/details?id=com.sqel" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              حمّل التطبيق الآن
+            </a>
+            <a class="btn btn-wa" href="https://chat.whatsapp.com/EhTAMB68rWM1tGGM0oNhkW" target="_blank" rel="noopener">
+              <svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              انضم إلى مجتمعنا
+            </a>
+          </div>
+
+          <p class="hero-note reveal d4">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            دروس مجانية للتجربة قبل الاشتراك • يعمل على أجهزة الأندرويد
+          </p>
+
+          <div class="hero-stats reveal d4" role="list" aria-label="أرقام التطبيق">
+            <div class="stat" role="listitem">
+              <strong><span class="count" data-target="4.6" data-decimals="1">0</span><span class="star" aria-hidden="true">★</span></strong>
+              <span>تقييم متجر Google Play</span>
+            </div>
+            <div class="stat" role="listitem">
+              <strong>+<span class="count" data-target="10">0</span> آلاف</strong>
+              <span>عملية تنزيل</span>
+            </div>
+            <div class="stat" role="listitem">
+              <strong>+<span class="count" data-target="80">0</span></strong>
+              <span>نموذجًا وزاريًا محلولًا</span>
+            </div>
+            <div class="stat" role="listitem">
+              <strong><span class="count" data-target="6">0</span></strong>
+              <span>مواد أساسية للثالث الثانوي</span>
+            </div>
+          </div>
+          <p class="stats-src reveal d4">وفق بيانات صفحة التطبيق الرسمية على متجر Google Play.</p>
+        </div>
+
+        <div class="hero-visual reveal d2" aria-hidden="false">
+          <div class="halo" aria-hidden="true"></div>
+          <div class="orbit orbit-a" aria-hidden="true"></div>
+          <div class="orbit orbit-b" aria-hidden="true"></div>
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="phone-status" aria-hidden="true">
+                <span class="ps-time">9:41</span>
+                <span class="ps-island"></span>
+                <span class="ps-icons">
+                  <svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+                  <svg viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="0.6" y="0.6" width="22" height="10.8" rx="3"/><rect x="2.4" y="2.4" width="16" height="7.2" rx="1.6" fill="currentColor" stroke="none"/><path d="M24.4 4v4" stroke-linecap="round" stroke-width="1.6"/></svg>
+                </span>
+              </div>
+
+              <div class="splash">
+                <div class="app-icon">
+                  <img class="hero-logo" src="assets/logo.png" alt="شعار تطبيق صُنّاع القادة: درع فضي إطاره، نصفه الأعلى أحمر وفيه قبضة يد ترفع علمًا، ونصفه الأسفل أسود وفيه صف من الأشخاص" width="340" height="399" fetchpriority="high">
+                </div>
+                <strong class="splash-name">تطبيق صُنّاع القادة</strong>
+                <span class="splash-tag">حيث يبدأ التفوق… وتولد القيادة</span>
+                <span class="splash-loader" aria-hidden="true"><i></i></span>
+              </div>
+
+              <span class="home-indicator" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="chip chip-1" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>
+            4.6 على Google Play
+          </div>
+          <div class="chip chip-2" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            +10 آلاف تنزيل
+          </div>
+          <div class="chip chip-3" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            يعمل بدون إنترنت
+          </div>
+        </div>
+      </div>
+      <div class="hero-divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- ══════════════ 2) التعريف بالتطبيق ══════════════ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker"><span class="dot" aria-hidden="true"></span>تعرّف على التطبيق</span>
+          <h2>أكثر من تطبيق… <span class="grad">مشروع تربوي متكامل</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              تطبيق <strong>صُنّاع القادة</strong> أحد المشاريع التعليمية الرقمية التابعة لمركز
+              صُنّاع القادة للاستشارات والتدريب، ويستهدف طلاب الصف الثالث الثانوي العلمي في
+              الجمهورية اليمنية، عبر منصة إلكترونية متكاملة تعمل على نظام الأندرويد.
+            </p>
+            <p>
+              يقوم التطبيق على تقديم شرح تفصيلي للمقررات الدراسية بواسطة نخبة من المدرسين
+              المتخصصين المعروفين على مستوى الجمهورية، مع اختبارات وزارية وتصحيح آلي —
+              ليكون رفيق الطالب في رحلته كاملة، من الدرس الأول حتى يوم النتيجة.
+            </p>
+            <p class="about-value">
+              انضمامك هنا ليس اشتراكًا في «دروس إضافية» فقط؛ إنه قرار بانتقالك إلى مسارٍ
+              واضح: منهج مكتمل، مدرسون تعرفهم، اختبارات تقيس تقدمك، ومجتمع يدفعك نحو
+              المقدمة.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card reveal d1">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <h3>لمن هذا التطبيق؟</h3>
+              <p>طلاب الصف الثالث الثانوي — القسم العلمي، في جميع المحافظات.</p>
+            </article>
+            <article class="info-card reveal d2">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </span>
+              <h3>ماذا يغطي؟</h3>
+              <p>جميع مواد القسم العلمي — للفصلين الدراسيين معًا، بكامل المنهج.</p>
+            </article>
+            <article class="info-card reveal d3">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+              <h3>كم مدة الاشتراك؟</h3>
+              <p>سنة كاملة (365 يومًا) من تاريخ التفعيل — لكل المواد والفصلين.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="programs reveal">
+          <span class="programs-label">برامج إضافية من المركز:</span>
+          <ul class="programs-list">
+            <li>محترف الذكاء الاصطناعي</li>
+            <li>أساسيات اللغة الإنجليزية</li>
+            <li>من عاطل إلى مستثمر</li>
+            <li>إدارة الأعمال الحديثة</li>
+            <li>دبلوم الناطق الشامل</li>
+            <li>دبلوم الذكاء الاصطناعي</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 3) المميزات والفوائد ══════════════ -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker"><span class="dot" aria-hidden="true"></span>المميزات والفوائد</span>
+          <h2>كل ما تحتاجه للتفوق… <span class="grad">في مكان واحد</span></h2>
+          <p class="section-sub">مميزات حقيقية داخل التطبيق، كل واحدة منها مصممة لتصل بك إلى نتيجة ملموسة.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            </span>
+            <h3>شرح تفصيلي بالصوت والصورة</h3>
+            <p>المنهج كاملًا وبجودة عالية، درسًا بعد درس، كأن المدرس أمامك.</p>
+          </article>
+
+          <article class="feature-card reveal d1">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></svg>
+            </span>
+            <h3>أكثر من 80 نموذجًا وزاريًا محلولًا</h3>
+            <p>تدرّب على أسلوب الامتحان الحقيقي حتى إتقانه قبل يوم الامتحان.</p>
+          </article>
+
+          <article class="feature-card reveal d2">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </span>
+            <h3>ملخصات لجميع المواد</h3>
+            <p>مراجعة مركّزة تُحصّلك المعلومة قبل الامتحان بوقت قصير.</p>
+          </article>
+
+          <article class="feature-card reveal d3">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9.6 9.2a2.6 2.6 0 0 1 5 .9c0 1.7-2.4 1.9-2.4 3.2"/><line x1="12.2" y1="16.4" x2="12.21" y2="16.4"/></svg>
+            </span>
+            <h3>طرح الأسئلة في أي وقت</h3>
+            <p>انبس عن أي نقطة صعبة في أي مادة، متى ما احتجت إلى توضيح.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><polyline points="9 14 11 16 15 12"/></svg>
+            </span>
+            <h3>اختبر نفسك بنفسك</h3>
+            <p>اختبارات وزارية لأي مادة مع تصحيح آلي يظهر لك مستواك فورًا.</p>
+          </article>
+
+          <article class="feature-card reveal d1">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            </span>
+            <h3>يعمل بدون إنترنت</h3>
+            <p>بعد تركيب «الذاكرة السحرية» تشاهد كل دروسك دون الحاجة إلى النت.</p>
+          </article>
+
+          <article class="feature-card reveal d2">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            </span>
+            <h3>إرشادات ونصائح للتفوق</h3>
+            <p>قواعد عملية مجرّبة تقودك نحو المقدمة خطوة بخطوة.</p>
+          </article>
+
+          <article class="feature-card reveal d3">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+            </span>
+            <h3>دروس مجانية للتجربة</h3>
+            <p>افتح «الدورات المجانية» أسفل القائمة الرئيسية وشاهد قبل أن تقرر.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 3.5) من حملاتنا ══════════════ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker"><span class="dot" aria-hidden="true"></span>من حملاتنا</span>
+          <h2>تعلّم من البيت… <span class="grad">مع أفضل المدرسين</span></h2>
+          <p class="section-sub">التطبيق الأول لدراسة منهج الثالث الثانوي من أي مكان — لقطات من حملات صُنّاع القادة الرسمية.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="g-item g-wide zoomable reveal" type="button" data-full="assets/gallery/banner.jpg" data-caption="تطبيق صُنّاع القادة — تعلّم من البيت مع أفضل المدرسين في الجمهورية اليمنية" aria-label="تكبير صورة: تعلّم من البيت مع أفضل المدرسين">
+            <img src="assets/gallery/banner.jpg" alt="غلاف تطبيق صُنّاع القادة: جوال يعرض شعار التطبيق وعبارة تعلّم من البيت مع أفضل المدرسين في الجمهورية اليمنية" width="960" height="829" loading="lazy" decoding="async">
+          </button>
+          <button class="g-item zoomable reveal d1" type="button" data-full="assets/gallery/promo-phone.jpg" data-caption="التطبيق الأول لدراسة المنهج للصف الثالث الثانوي من أي مكان" aria-label="تكبير صورة: التطبيق الأول لدراسة المنهج">
+            <img src="assets/gallery/promo-phone.jpg" alt="إعلان: تطبيق صُنّاع القادة، التطبيق الأول لدراسة المنهج للصف الثالث الثانوي من أي مكان، متاح على Google Play" width="960" height="960" loading="lazy" decoding="async">
+          </button>
+          <button class="g-item zoomable reveal d2" type="button" data-full="assets/gallery/promo-question.jpg" data-caption="عندك سؤال؟ التطبيق في جوّالك — متاح على Google Play" aria-label="تكبير صورة: التطبيق متاح على Google Play">
+            <img src="assets/gallery/promo-question.jpg" alt="إعلان: جوال يعرض أيقونة تطبيق صُنّاع القادة بجانب علامة استفهام، متاح على Google Play" width="960" height="960" loading="lazy" decoding="async">
+          </button>
+          <button class="g-item zoomable reveal d3" type="button" data-full="assets/gallery/app-card.jpg" data-caption="تطبيق صُنّاع القادة — مركز صُنّاع القادة للاستشارات والتدريب" aria-label="تكبير صورة: أيقونة تطبيق صُنّاع القادة">
+            <img src="assets/gallery/app-card.jpg" alt="أيقونة تطبيق صُنّاع القادة مع شعار مركز صُنّاع القادة للاستشارات والتدريب" width="960" height="960" loading="lazy" decoding="async">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 4) لماذا صُنّاع القادة؟ ══════════════ -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker"><span class="dot" aria-hidden="true"></span>لماذا صُنّاع القادة؟</span>
+          <h2>علامة تربويّة… <span class="grad">تصنع الفارق</span></h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <h3>هوية قيادية راسخة</h3>
+            <p>نشأ التطبيق من مركز تدريب حقيقي في صنعاء، يحمل اسمًا وشعارًا يعنيان الالتزام والقيادة — لا مجرد خدمة دروس عابرة.</p>
+          </article>
+
+          <article class="why-card reveal d1">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </span>
+            <h3>نخبة معروفة بأسمائها</h3>
+            <p>مدرسون لهم تأليفاتهم ومكانتهم على مستوى الجمهورية — تعرف من يشرح لك، وتعرف قيمة ما بين يديك.</p>
+          </article>
+
+          <article class="why-card reveal d2">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <h3>منهج كامل بلا استثناءات</h3>
+            <p>كل مواد القسم العلمي للفصلين معًا، بشرح مبسط يركّز على الفهم والتطبيق والاستعداد للاختبارات.</p>
+          </article>
+
+          <article class="why-card reveal d3">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </span>
+            <h3>نتائج تتحدث عن نفسها</h3>
+            <p>أوائل ومتميزون يحملون أسماءهم ونسبهم في كل دفعة — سجل حقيقي أمام عينيك.</p>
+          </article>
+        </div>
+
+        <!-- نخبة المدرسين -->
+        <div class="teachers">
+          <h3 class="sub-title reveal">نخبة المدرسين</h3>
+          <div class="teachers-grid">
+            <article class="teacher-card reveal">
+              <figure class="teacher-photo" style="--pos: 50% 40%; --zoom: 1.6; --origin: 74% 38%;">
+                <img src="assets/teachers/talal-alshawafi.jpg" alt="الأستاذ طلال الشوافي" width="1024" height="1024" loading="lazy" decoding="async">
+                <span class="subject">الكيمياء</span>
+              </figure>
+              <div class="teacher-body">
+                <h4>أ/ طلال الشوافي</h4>
+                <p>مؤلف «السلسلة المختارة» — شرح متدرج يركّز على الفهم العميق وحل الأفكار الوزارية.</p>
+              </div>
+            </article>
+            <article class="teacher-card reveal d1">
+              <figure class="teacher-photo" style="--pos: 50% 30%; --zoom: 1.3; --origin: 30% 22%;">
+                <img src="assets/teachers/amin-amer.jpg" alt="الأستاذ أمين عامر" width="1024" height="1024" loading="lazy" decoding="async">
+                <span class="subject">اللغة العربية</span>
+              </figure>
+              <div class="teacher-body">
+                <h4>أ/ أمين عامر</h4>
+                <p>مؤلف كتاب «التيسير» — أسلوب مميز في تبسيط القواعد والمهارات اللغوية.</p>
+              </div>
+            </article>
+            <article class="teacher-card reveal d2">
+              <figure class="teacher-photo" style="--pos: 50% 35%; --zoom: 1.2; --origin: 30% 30%;">
+                <img src="assets/teachers/khaled-alqalthi.jpg" alt="الأستاذ خالد القلذي" width="1024" height="1024" loading="lazy" decoding="async">
+                <span class="subject">الرياضيات</span>
+              </figure>
+              <div class="teacher-body">
+                <h4>أ/ خالد القلذي</h4>
+                <p>مؤلف كتاب «روائع القلذي» — يجمع بين قوة الشرح والتدريب المكثف على نماذج الاختبارات.</p>
+              </div>
+            </article>
+            <article class="teacher-card reveal">
+              <figure class="teacher-photo" style="--pos: 50% 22%; --zoom: 1.15; --origin: 50% 34%;">
+                <img src="assets/teachers/abubakr-hafeez.jpg" alt="الأستاذ أبوبكر حفيظ" width="860" height="860" loading="lazy" decoding="async">
+                <span class="subject">الفيزياء</span>
+              </figure>
+              <div class="teacher-body">
+                <h4>أ/ أبوبكر حفيظ</h4>
+                <p>مؤلف ملزمة «المعين» — يربط المفاهيم الفيزيائية بالتطبيقات العملية بأسلوب واضح.</p>
+              </div>
+            </article>
+            <article class="teacher-card reveal d1">
+              <figure class="teacher-photo" style="--pos: 50% 30%; --zoom: 1.3; --origin: 28% 24%;">
+                <img src="assets/teachers/shaya-farhan.jpg" alt="الأستاذ شايع فرحان مياح" width="1024" height="1024" loading="lazy" decoding="async">
+                <span class="subject">الأحياء</span>
+              </figure>
+              <div class="teacher-body">
+                <h4>أ/ شايع فرحان</h4>
+                <p>مؤلف «المتفوق» و«الشامل الذهبي» — شرح شامل يساعدك على إتقان المفاهيم وتحقيق التفوق.</p>
+              </div>
+            </article>
+            <article class="teacher-card reveal d2">
+              <figure class="teacher-photo" style="--pos: 50% 25%; --zoom: 1; --origin: 50% 30%;">
+                <img src="assets/teachers/nashwan-alzalab.jpg" alt="الأستاذ نشوان الزلب" width="1080" height="1080" loading="lazy" decoding="async">
+                <span class="subject">اللغة الإنجليزية</span>
+              </figure>
+              <div class="teacher-body">
+                <h4>أ/ نشوان الزلب</h4>
+                <p>مؤلف كتاب «المميز الذهبي» — منهجية مبسطة لبناء المهارات اللغوية والاستعداد النهائي.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- نتائج الطلاب -->
+        <div class="results">
+          <h3 class="sub-title reveal">نتائج تتحدث عن نفسها</h3>
+          <div class="results-layout">
+          <figure class="results-figure reveal">
+            <button class="zoomable" type="button" data-full="assets/gallery/top-students.jpg" data-caption="أوائل الجمهورية من مركز وتطبيق صُنّاع القادة — 2024 و2025م" aria-label="تكبير صورة أوائل الجمهورية">
+              <img src="assets/gallery/top-students.jpg" alt="لوحة أوائل الجمهورية من مركز وتطبيق صُنّاع القادة لعامَي 2024 و2025م بصورهم ومعدلاتهم" width="1080" height="1080" loading="lazy" decoding="async">
+              <span class="zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+            </button>
+            <figcaption>أوائل الجمهورية من مركز وتطبيق صُنّاع القادة — 2024 و2025م</figcaption>
+          </figure>
+          <div class="results-side">
+          <div class="results-grid">
+            <article class="result-card reveal">
+              <strong class="rate"><span class="count" data-target="99.13" data-decimals="2">0</span>%</strong>
+              <span class="name">البتول فضائل</span>
+            </article>
+            <article class="result-card reveal d1">
+              <strong class="rate"><span class="count" data-target="99" data-decimals="0">0</span>%</strong>
+              <span class="name">شمس علي يحيى عبدالله الجرب</span>
+            </article>
+            <article class="result-card reveal d2">
+              <strong class="rate"><span class="count" data-target="98.19" data-decimals="2">0</span>%</strong>
+              <span class="name">عائشة محمد علي حسين صالح</span>
+            </article>
+            <article class="result-card reveal d3">
+              <strong class="rate"><span class="count" data-target="97" data-decimals="0">0</span>%</strong>
+              <span class="name">أبرار الشامي</span>
+            </article>
+          </div>
+          <p class="results-note reveal">من متميزي تطبيق صُنّاع القادة للعام الدراسي 2025/2026م — كما وردت في الملف الرسمي للمركز.</p>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 5) المجتمع ══════════════ -->
+    <section class="section community" id="community">
+      <div class="container community-grid">
+        <div class="community-copy">
+          <span class="kicker reveal"><span class="dot" aria-hidden="true"></span>مجتمع صُنّاع القادة</span>
+          <h2 class="reveal d1">لا تسير الطريق <span class="grad">وحدك</span></h2>
+          <p class="reveal d2">
+            رحلة الثالث الثانوي أشهر طويلة من الاجتهاد، وفيها يكون الانتماء نصف النجاح.
+            مجتمع صُنّاع القادة على واتساب يجمع طلابًا يسلكون نفس الطريق: يتشاركون
+            التجربة، وتبادلون الإرشادات، ويستيقظون على دافع واحد — أن تُحاط بالقادة حتى
+            تصير منهم.
+          </p>
+          <ul class="community-list reveal d3">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              تواصل مباشر مع زملائك في العام الدراسي نفسه
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              تبادل الخبرات والإرشادات والتحفيز اليومي
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              مواكبة رحلة العام الدراسي والامتحانات معًا
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              انضمام فوري بضغطة واحدة ودون أي خطوات إضافية
+            </li>
+          </ul>
+          <a class="btn btn-wa btn-lg reveal d4" href="https://chat.whatsapp.com/EhTAMB68rWM1tGGM0oNhkW" target="_blank" rel="noopener">
+            <svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            انضم إلى مجتمع صُنّاع القادة
+          </a>
+        </div>
+
+        <div class="community-visual reveal d2" aria-hidden="true">
+          <div class="wa-card">
+            <span class="wa-badge">
+              <svg class="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </span>
+            <strong>مجتمع واتساب</strong>
+            <span class="wa-sub">طلاب الثالث الثانوي — معًا نحو المقدمة</span>
+            <div class="wa-chips">
+              <span>انضمام مجاني</span>
+              <span>بضغطة واحدة</span>
+              <span>دون وسيط</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 6) الدعوة النهائية ══════════════ -->
+    <section class="section cta" id="cta">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>قرارك اليوم… <span class="grad">سبب تفوقك غدًا</span></h2>
+          <p>
+            ابدأ بدروس مجانية، وتابع المنهج كاملًا مع نخبة المدرسين، وكن بين قادة
+            المستقبل. حمّل التطبيق الآن — وانضم إلى مجتمعك من اليوم الأول.
+          </p>
+          <div class="cta-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.sqel" target="_blank" rel="noopener" class="badge-link">
+              <img src="assets/play-badge-ar.png" alt="حمّل التطبيق الآن من متجر Google Play" width="180" height="70" loading="lazy" decoding="async">
+            </a>
+            <a class="btn btn-wa" href="https://chat.whatsapp.com/EhTAMB68rWM1tGGM0oNhkW" target="_blank" rel="noopener">
+              <svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              انضم إلى مجتمعنا على واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════ 7) التذييل ══════════════ -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="شعار تطبيق صُنّاع القادة" width="76" height="89" loading="lazy" decoding="async">
+        <strong>صُنّاع القادة</strong>
+        <p>تطبيق تعليمي من مركز صُنّاع القادة للاستشارات والتدريب — صنعاء، اليمن.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="روابط سريعة">
+        <h3>روابط سريعة</h3>
+        <a href="#about">عن التطبيق</a>
+        <a href="#features">المميزات والفوائد</a>
+        <a href="#why">لماذا صُنّاع القادة؟</a>
+        <a href="#community">المجتمع</a>
+        <a href="https://play.google.com/store/apps/details?id=com.sqel" target="_blank" rel="noopener">حمّل التطبيق</a>
+        <a href="https://chat.whatsapp.com/EhTAMB68rWM1tGGM0oNhkW" target="_blank" rel="noopener">مجتمع واتساب</a>
+      </nav>
+
+      <div class="footer-contact">
+        <h3>تواصل معنا</h3>
+        <a href="tel:+967780789223">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span dir="ltr">+967 780 789 223</span>
+        </a>
+        <a href="tel:+967770999795">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span dir="ltr">+967 770 999 795</span>
+        </a>
+        <a href="mailto:sonaacustmer@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span dir="ltr">sonaacustmer@gmail.com</span>
+        </a>
+        <a class="addr" href="https://maps.app.goo.gl/wEcUW5qWr5DiNKgw7" target="_blank" rel="noopener" title="فتح الموقع والاتجاهات في خرائط جوجل">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>صنعاء — جولة كنتاكي — أمام فندق سبأ لاند<small class="map-hint">عرض على خرائط جوجل والاتجاهات ↗</small></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="container footer-bar-inner">
+        <p>© <span id="year">2026</span> مركز صُنّاع القادة للاستشارات والتدريب — جميع الحقوق محفوظة.</p>
+        <p class="dev">تطوير وتصميم: م/سليم عيسى</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- عارض الصور المكبّرة -->
+  <dialog class="lightbox" id="lightbox" aria-label="عرض الصورة">
+    <button class="lb-close" type="button" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
